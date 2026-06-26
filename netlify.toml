@@ -1,0 +1,4 @@
+[build]
+  base    = "Frontend-battle/my-app"
+  command = "npm install && npm run build"
+  publish = "dist"
